@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import "./VolunteerDashboard.css";
+import "./volunteerdashboard.css";
 
 const HIGH_CASE_VOLUNTEER_THRESHOLD = 10;
 
